@@ -1,0 +1,15 @@
+# Run from workspace root: docker compose up --build
+services:
+  backend:
+    image: skypath-backend:latest
+    build: ./skypath/backend
+    ports:
+      - "8080:8080"
+
+  frontend:
+    image: skypath-frontend:latest
+    build: ./skypath/frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend

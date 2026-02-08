@@ -1,0 +1,12 @@
+com\skypath\config\WebConfig.class
+com\skypath\config\FlightDataLoader.class
+com\skypath\api\dto\LayoverDto.class
+com\skypath\model\Airport.class
+com\skypath\service\ItinerarySearchService.class
+com\skypath\api\SearchController.class
+com\skypath\api\dto\ItineraryDto.class
+com\skypath\SkyPathApplication.class
+com\skypath\model\FlightsDataset.class
+com\skypath\api\dto\FlightSegmentDto.class
+com\skypath\service\TimeHelper.class
+com\skypath\model\Flight.class

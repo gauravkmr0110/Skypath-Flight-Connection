@@ -1,0 +1,156 @@
+.results {
+  min-height: 120px;
+}
+
+.results-idle p,
+.results-empty p,
+.results-loading p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.results-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.results-error {
+  padding: 1rem;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--error);
+  border-radius: var(--radius);
+}
+
+.error-message {
+  margin: 0;
+  color: var(--error);
+}
+
+.results-empty .muted {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.results-heading {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+.itinerary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.itinerary-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.itinerary-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: rgba(59, 130, 246, 0.08);
+  border-bottom: 1px solid var(--border);
+}
+
+.itinerary-badge {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.itinerary-total-duration {
+  font-weight: 600;
+}
+
+.itinerary-price {
+  margin-left: auto;
+  font-weight: 700;
+  color: var(--success);
+}
+
+.itinerary-body {
+  padding: 1rem;
+}
+
+.segment {
+  padding: 0.75rem 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.segment:last-child {
+  border-bottom: none;
+}
+
+.segment-route {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.segment-route .airport {
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.segment-route .duration {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.segment-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.segment-times {
+  font-size: 0.9rem;
+  margin-top: 0.2rem;
+}
+
+.layover {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0 0.5rem 1.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  border-left: 2px solid var(--border);
+  margin-left: 0.5rem;
+}
+
+.layover-label {
+  font-weight: 500;
+}
+
+.layover-duration {
+  color: var(--accent);
+}
+
+.layover-times {
+  margin-left: auto;
+}
